@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News article</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>News/Article Website <area shape="" coords="" href="" alt=""></h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="news.html">News articles</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Dark Mode Toggle -->
+  <div class="dark-mode-bar">
+    <span>🌞</span>
+    <label class="switch">
+      <input type="checkbox" id="darkToggle">
+      <span class="slider"></span>
+    </label>
+    <span>🌙</span>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to News site article</h2>
+    <p></p>
+  </section>
+
+  <!-- Featured News Section -->
+  <section class="news-gallery">
+    <h2>Latest News</h2>
+
+    <div class="news-card">
+      <img src="f.jpg" alt="AI Workshop">
+      <h3>Flod Control</h3>
+      <p>An ongoing issue in flood control is the inadequate drainage systems that fail to handle heavy rainfall, causing frequent urban flooding.</p>
+    </div>
+
+    <div class="news-card">
+      <img src="r.jpg" alt="Robotics Team">
+      <h3>Rally</h3>
+      <p>An issue raised during the rally in Luneta focused on the government’s slow response and ineffective flood control measures in urban areas.</p>
+    </div>
+
+    <div class="news-card">
+      <img src="d.jpg" alt="Coding Bootcamp">
+      <h3>Duterte arrested</h3>
+      <p>Former Philippine President Rodrigo Duterte was arrested in March 2025 by the ICC for alleged crimes against humanity linked to his war on drugs.</p>
+    </div>
+
+    <div class="news-card">
+      <img src="p.jpg" alt="Research Center">
+      <h3>Polluted plastic</h3>
+      <p>Plastic pollution in the Philippines remains a serious environmental problem, harming marine life, clogging waterways, and threatening both human health and ecosystems.</p>
+    </div>
+
+    <div class="news-card">
+      <img src="l.jpg" alt="Digital Fair">
+      <h3>Earthquake on cebu</h3>
+      <p>The earthquake in Cebu caused fear and damage, reminding everyone of the importance of preparedness and accurate information during disasters.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; Asian Institute Of Technology and Technology</p>
+  </footer>
+
+  <!-- JavaScript (kept inside index.html only) -->
+  <script>
+    const toggle = document.getElementById('darkToggle');
+    toggle.addEventListener('change', () => {
+      document.body.classList.toggle('dark-mode', toggle.checked);
+    });
+  </script>
+</body>
+</html>
